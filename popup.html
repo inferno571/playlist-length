@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Playlist Length</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h3>YouTube Playlist Length</h3>
+    </header>
+
+    <div class="content">
+      <div class="form-group">
+        <label for="apiKey">YouTube API Key <span class="required">*</span></label>
+        <input type="text" id="apiKey" placeholder="Enter your YouTube Data API Key" />
+        <small>Required. <a href="https://console.cloud.google.com/apis/credentials" target="_blank">Get one here</a>.</small>
+      </div>
+
+      <div class="form-group">
+        <label for="searchString">Playlist/Video Links</label>
+        <textarea id="searchString" rows="4" placeholder="youtube.com/playlist?list=..."></textarea>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <input type="number" id="rangeStart" placeholder="Start (1)" min="1">
+        </div>
+        <div class="col">
+          <input type="number" id="rangeEnd" placeholder="End (500)" min="1">
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <input type="number" id="customSpeed" placeholder="Custom Speed (e.g. 2.25)" step="0.01" min="0.1">
+      </div>
+
+      <button id="analyzeBtn" class="btn-primary">Analyze</button>
+
+      <div id="loading" class="hidden">Processing...</div>
+      <div id="error" class="error hidden"></div>
+      
+      <div id="results"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

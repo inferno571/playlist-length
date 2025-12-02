@@ -1,0 +1,112 @@
+body {
+  width: 350px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+.container {
+  padding: 15px;
+}
+
+header h3 {
+  margin: 0 0 15px 0;
+  color: #d32f2f;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+textarea, input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; 
+  font-size: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.col {
+  flex: 1;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 10px;
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #b71c1c;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  font-size: 12px;
+  text-align: center;
+}
+
+#loading {
+  text-align: center;
+  margin-top: 10px;
+  color: #666;
+}
+
+/* Result Cards */
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.card-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 13px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.card-detail {
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 2px 0;
+}
+
+.required {
+  color: red;
+}
+small {
+    font-size: 10px;
+    color: #666;
+}
